@@ -1,0 +1,91 @@
+
+body {
+    
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* ترکیب آبی-مشکی */
+  font-family: 'Arial', sans-serif;
+
+}
+
+.card {
+    .
+  background: rgba(255, 255, 255, 0.05); /* نیمه‌شفاف */
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); /* سایه جذاب */
+  backdrop-filter: blur(10px); /* افکت شیشه‌ای */
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 2rem;
+  text-align: center;
+  color: white;
+  width: 300px;
+
+
+}
+
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+font-size: 1.5rem;         /* کوچکتر از قبل */
+  margin: 0.5rem 0 0.2rem;   /* فاصله کم از عکس */
+  font-weight: 500;          /* فونت باریک‌تر برای حس مینیمال */
+  color: white;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #ccc;
+font-size: 0.9rem;
+  margin: 0;
+  opacity: 0.7;
+  font-weight: 300;
+  color: white;
+}
+
+.icons a {
+    margin: 0 10px;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.icons a:hover {
+    color: #ccc;
+}
+.icons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.icons .row {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.icons .row a {
+  color: white;
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+.icons .row a:hover {
+  color: #00bcd4;
+}
+
